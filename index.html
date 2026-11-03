@@ -4,6 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Broc Mayo</title>
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="/icons/socialq-icon-512.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <meta name="description" content="Broc Mayo builds automations and talks about AI as money decisions. YouTube, public tools, and work that had to hold up." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -317,6 +320,34 @@
       border-bottom: 1px solid var(--rule);
       padding: .1rem 0;
     }
+    .app {
+      margin-top: 1.75rem;
+      display: flex;
+      gap: .9rem;
+      align-items: center;
+    }
+    .app img {
+      width: 56px;
+      height: 56px;
+      border-radius: 13px;
+      flex: none;
+    }
+    .app h3 {
+      font-size: .78rem;
+      font-weight: 600;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: .2rem;
+    }
+    .app p {
+      font-size: .92rem;
+      color: var(--muted);
+    }
+    .app a {
+      color: var(--ink);
+      font-weight: 500;
+    }
     .tools a:hover {
       color: var(--accent);
       border-bottom-color: var(--accent);
@@ -515,6 +546,14 @@
           <li><a href="https://brocamayo.github.io/claude-power-user-map" target="_blank" rel="noopener noreferrer">claude-power-user-map</a></li>
           <li><a href="https://github.com/brocamayo/youtube-learn" target="_blank" rel="noopener noreferrer">youtube-learn</a></li>
         </ul>
+      </div>
+
+      <div class="app" id="socialq">
+        <img src="/icons/socialq-icon-512.png" alt="socialq app icon" width="56" height="56" />
+        <div>
+          <h3>socialq</h3>
+          <p>My video scheduler. It posts my own videos to my own YouTube, Instagram, Facebook, TikTok and X accounts. <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></p>
+        </div>
       </div>
     </section>
 
