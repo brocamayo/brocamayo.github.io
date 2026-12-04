@@ -3,18 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Broc Mayo</title>
+  <title>Broc Mayo, Program Manager</title>
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" href="/icons/socialq-icon-512.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-  <meta name="description" content="Broc Mayo builds automations and talks about AI as money decisions. YouTube, public tools, and work that had to hold up." />
+  <meta name="description" content="Broc Mayo is a Supply Chain Program Manager at Tesla. He runs hardware, manufacturing, supply chain, and new product introduction programs, and is open to Program Manager and Technical Program Manager roles." />
+  <link rel="canonical" href="https://brocamayo.github.io/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,640&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
   <style>
     :root {
       --paper: #f4efe6;
-      --paper-2: #ebe4d6;
+      --paper-2: #fffdf8;
       --ink: #1b1814;
       --muted: #6e675c;
       --rule: #d5cbb8;
@@ -25,7 +26,7 @@
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-    html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
+    html { scroll-behavior: smooth; scroll-padding-top: 1.25rem; }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
     }
@@ -34,26 +35,26 @@
       font-family: "Source Sans 3", "Segoe UI", sans-serif;
       color: var(--ink);
       background: var(--paper);
-      line-height: 1.55;
+      line-height: 1.5;
       font-size: 1.05rem;
     }
 
     a { color: var(--accent); text-underline-offset: 3px; }
     a:hover { color: var(--accent-hover); }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
     .wrap {
-      max-width: 1080px;
+      max-width: 1000px;
       margin: 0 auto;
       padding: 0 1.5rem;
     }
 
-    /* Masthead — not a sticky resume bar */
     .masthead {
       display: flex;
       align-items: baseline;
       justify-content: space-between;
       gap: 1.5rem;
-      padding: 1.35rem 0 1.15rem;
+      padding: 1.35rem 0 1.1rem;
       border-bottom: 1px solid var(--rule);
     }
     .wordmark {
@@ -68,91 +69,169 @@
     .masthead nav ul {
       list-style: none;
       display: flex;
-      gap: 1.4rem;
+      gap: 1.35rem;
       flex-wrap: wrap;
       justify-content: flex-end;
     }
     .masthead nav a {
       color: var(--muted);
       text-decoration: none;
-      font-size: .92rem;
-      font-weight: 500;
+      font-size: .95rem;
+      font-weight: 600;
     }
     .masthead nav a:hover { color: var(--ink); }
 
-    /* Opening — left-aligned, on paper, not a dark banner */
     .opening {
-      padding: 3.25rem 0 2.5rem;
-      max-width: 38rem;
+      padding: 2.6rem 0 1.6rem;
+      max-width: 40rem;
     }
     .opening h1 {
       font-family: Fraunces, Georgia, serif;
       font-weight: 560;
-      font-size: clamp(2.05rem, 5.2vw, 3.15rem);
+      font-size: clamp(2rem, 4.6vw, 2.85rem);
       letter-spacing: -.03em;
       line-height: 1.12;
-      margin-bottom: 1.1rem;
+      margin-bottom: .9rem;
     }
     .opening .lede {
-      font-size: 1.28rem;
+      font-size: 1.22rem;
       line-height: 1.45;
-      color: var(--ink);
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.15rem;
     }
-    .elsewhere {
+    .contact {
       display: flex;
       flex-wrap: wrap;
-      gap: .35rem 0;
-      font-size: .95rem;
+      gap: .2rem .15rem;
+      align-items: baseline;
+      font-size: 1rem;
     }
-    .elsewhere a {
+    .contact a {
       color: var(--ink);
-      text-decoration: none;
       font-weight: 600;
+      text-decoration: none;
     }
-    .elsewhere a:hover { color: var(--accent); text-decoration: underline; }
-    .elsewhere .sep { color: var(--rule); padding: 0 .7rem; user-select: none; }
+    .contact a:hover { color: var(--accent); text-decoration: underline; }
+    .sep { color: var(--muted); padding: 0 .45rem; user-select: none; }
 
-    /* Watch — the page, not a bolted-on section */
-    .watch {
-      padding: 0 0 4rem;
+    .about {
+      padding: 1.6rem 0 2.1rem;
+      border-top: 1px solid var(--rule);
     }
+    .about h2,
+    .work h2,
+    .tools h2,
+    .watch-head h2,
+    .app-note h2 {
+      font-family: Fraunces, Georgia, serif;
+      font-weight: 560;
+      letter-spacing: -.02em;
+    }
+    .about h2 { font-size: 1.7rem; margin-bottom: .75rem; }
+    .about p {
+      max-width: 40rem;
+      margin-bottom: .75rem;
+    }
+    .about .role { font-weight: 600; }
+    .facts {
+      list-style: none;
+      max-width: 40rem;
+      margin-top: .35rem;
+    }
+    .facts li {
+      padding: .28rem 0;
+      border-top: 1px solid var(--rule);
+    }
+    .facts li:last-child { border-bottom: 1px solid var(--rule); }
+
+    .work {
+      padding: 1.7rem 0 2.4rem;
+      border-top: 1px solid var(--rule);
+    }
+    .work h2 { font-size: 1.7rem; margin-bottom: .35rem; }
+    .work .intro {
+      color: var(--muted);
+      margin-bottom: 1.15rem;
+      max-width: 38rem;
+    }
+    .cases {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: .9rem;
+    }
+    .case.wide { grid-column: 1 / -1; }
+    .case {
+      background: var(--paper-2);
+      border: 1px solid var(--rule);
+      padding: 1rem 1.05rem 1.05rem;
+    }
+    .case h3 {
+      font-family: Fraunces, Georgia, serif;
+      font-size: 1.18rem;
+      font-weight: 560;
+      letter-spacing: -.02em;
+      line-height: 1.25;
+      margin-bottom: .55rem;
+    }
+    .case p {
+      font-size: .98rem;
+      margin-bottom: .42rem;
+    }
+    .case p:last-child { margin-bottom: 0; }
+    .label {
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .tools {
+      padding: 0 0 2.2rem;
+    }
+    .tools h2 { font-size: 1.35rem; margin-bottom: .6rem; }
+    .tools ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: .4rem .9rem;
+      max-width: 44rem;
+    }
+    .tools a {
+      color: var(--ink);
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 1px solid var(--rule);
+    }
+    .tools a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+    .watch { padding: 0 0 2.6rem; }
+    .watch-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.1rem;
+      border-top: 1px solid var(--rule);
+      padding-top: 1.5rem;
+    }
+    .watch-head h2 { font-size: 1.7rem; }
     .kicker {
       font-size: .78rem;
       font-weight: 600;
       letter-spacing: .08em;
       text-transform: uppercase;
       color: var(--accent);
-      margin-bottom: .4rem;
+      margin-bottom: .2rem;
     }
-    .watch-head {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 1rem;
-      margin-bottom: 1.25rem;
-      border-bottom: 1px solid var(--rule);
-      padding-bottom: .7rem;
-    }
-    .watch-head h2 {
-      font-family: Fraunces, Georgia, serif;
-      font-size: 1.85rem;
-      font-weight: 560;
-      letter-spacing: -.02em;
-    }
-    .watch-head .channel {
+    .channel {
       color: var(--muted);
       text-decoration: none;
-      font-size: .95rem;
-      font-weight: 500;
+      font-weight: 600;
       white-space: nowrap;
     }
-    .watch-head .channel:hover { color: var(--accent); text-decoration: underline; }
-
+    .channel:hover { color: var(--accent); text-decoration: underline; }
     .watch-grid {
       display: grid;
       grid-template-columns: 1.55fr 1fr;
-      gap: 1.75rem 2rem;
+      gap: 1.5rem 1.75rem;
       align-items: start;
     }
     .embed {
@@ -167,23 +246,22 @@
       display: block;
     }
     .featured-title {
-      margin-top: .7rem;
+      margin-top: .65rem;
       font-family: Fraunces, Georgia, serif;
-      font-size: 1.15rem;
+      font-size: 1.12rem;
       font-weight: 560;
       line-height: 1.3;
     }
     .featured-title a { color: inherit; text-decoration: none; }
     .featured-title a:hover { color: var(--accent); }
-
     .queue { list-style: none; }
     .queue li + li { border-top: 1px solid var(--rule); }
     .queue a {
       display: grid;
       grid-template-columns: 128px 1fr;
-      gap: .9rem;
+      gap: .85rem;
       align-items: center;
-      padding: .7rem 0;
+      padding: .65rem 0;
       text-decoration: none;
       color: inherit;
     }
@@ -195,238 +273,235 @@
       background: var(--embed-bg);
       display: block;
     }
-    .q-title {
+    .q-title { font-weight: 600; font-size: .95rem; line-height: 1.35; }
+    .q-meta { font-size: .8rem; color: var(--muted); margin-top: .15rem; }
+
+    .app-note {
+      padding: 1.4rem 0 1.6rem;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      gap: .9rem;
+      align-items: flex-start;
+    }
+    .app-note img {
+      width: 48px;
+      height: 48px;
+      border-radius: 11px;
+      flex: none;
+    }
+    .app-note h2 {
+      font-size: .78rem;
       font-weight: 600;
-      font-size: .95rem;
-      line-height: 1.35;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: .25rem;
     }
-    .q-meta {
-      font-size: .8rem;
+    .app-note p { font-size: .95rem; color: var(--muted); max-width: 40rem; }
+    .app-note a { font-weight: 600; }
+
+    footer {
+      border-top: 1px solid var(--rule);
+      padding: 1.15rem 0 2.1rem;
       color: var(--muted);
-      margin-top: .2rem;
+      font-size: .88rem;
     }
+    footer a { color: inherit; font-weight: 600; }
+    footer a:hover { color: var(--ink); }
+    .print-only { display: none; }
 
     @media (max-width: 820px) {
+      .cases { grid-template-columns: 1fr; }
+      .case.wide { grid-column: auto; }
       .watch-grid { grid-template-columns: 1fr; }
       .queue a { grid-template-columns: 112px 1fr; }
       .queue img { width: 112px; height: 63px; }
     }
 
-    /* About */
-    .about {
-      padding: 3.25rem 0 3.5rem;
-      border-top: 1px solid var(--rule);
-    }
-    .about h2 {
-      font-family: Fraunces, Georgia, serif;
-      font-size: 1.85rem;
-      font-weight: 560;
-      letter-spacing: -.02em;
-      margin-bottom: 1rem;
-    }
-    .about p {
-      max-width: 40rem;
-      color: var(--ink);
-      margin-bottom: 1rem;
-    }
-    .about p:last-child { margin-bottom: 0; }
-
-    /* Proof — compact, later, no fake dashboards */
-    .proof {
-      padding: 3.25rem 0 3.5rem;
-      border-top: 1px solid var(--rule);
-    }
-    .proof h2 {
-      font-family: Fraunces, Georgia, serif;
-      font-size: 1.85rem;
-      font-weight: 560;
-      letter-spacing: -.02em;
-      margin-bottom: .55rem;
-    }
-    .proof .intro {
-      max-width: 40rem;
-      color: var(--muted);
-      margin-bottom: 1.75rem;
-    }
-    .outcomes {
-      list-style: none;
-      max-width: 40rem;
-      border-top: 1px solid var(--rule);
-    }
-    .outcomes li {
-      display: grid;
-      grid-template-columns: 6.5rem 1fr;
-      gap: 1rem;
-      padding: .7rem 0;
-      border-bottom: 1px solid var(--rule);
-    }
-    .outcomes .fig {
-      font-family: Fraunces, Georgia, serif;
-      font-weight: 640;
-      font-size: 1.15rem;
-      letter-spacing: -.02em;
-    }
-    .outcomes p { color: var(--muted); font-size: .95rem; }
-    .shipped {
-      margin-top: 1.75rem;
-      max-width: 42rem;
-    }
-    .shipped h3 {
-      font-size: .78rem;
-      font-weight: 600;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: .55rem;
-    }
-    .shipped ul {
-      list-style: none;
-      color: var(--ink);
-    }
-    .shipped li {
-      padding: .28rem 0;
-      padding-left: 1rem;
-      position: relative;
-    }
-    .shipped li::before {
-      content: "–";
-      position: absolute;
-      left: 0;
-      color: var(--muted);
-    }
-    .tools {
-      margin-top: 1.75rem;
-    }
-    .tools h3 {
-      font-size: .78rem;
-      font-weight: 600;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: .7rem;
-    }
-    .tools ul {
-      list-style: none;
-      display: flex;
-      flex-wrap: wrap;
-      gap: .45rem .55rem;
-    }
-    .tools a {
-      display: inline-block;
-      color: var(--ink);
-      text-decoration: none;
-      font-size: .92rem;
-      font-weight: 500;
-      border-bottom: 1px solid var(--rule);
-      padding: .1rem 0;
-    }
-    .app {
-      margin-top: 1.75rem;
-      display: flex;
-      gap: .9rem;
-      align-items: center;
-    }
-    .app img {
-      width: 56px;
-      height: 56px;
-      border-radius: 13px;
-      flex: none;
-    }
-    .app h3 {
-      font-size: .78rem;
-      font-weight: 600;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: .2rem;
-    }
-    .app p {
-      font-size: .92rem;
-      color: var(--muted);
-    }
-    .app a {
-      color: var(--ink);
-      font-weight: 500;
-    }
-    .tools a:hover {
-      color: var(--accent);
-      border-bottom-color: var(--accent);
-    }
-
-    /* Close */
-    .close {
-      padding: 3.25rem 0 3rem;
-      border-top: 1px solid var(--rule);
-    }
-    .close h2 {
-      font-family: Fraunces, Georgia, serif;
-      font-size: 1.85rem;
-      font-weight: 560;
-      letter-spacing: -.02em;
-      margin-bottom: .7rem;
-    }
-    .close p {
-      max-width: 36rem;
-      margin-bottom: 1.25rem;
-    }
-
-    footer {
-      border-top: 1px solid var(--rule);
-      padding: 1.25rem 0 2.25rem;
-      color: var(--muted);
-      font-size: .85rem;
-    }
-    footer a {
-      color: inherit;
-      font-weight: 500;
-      text-underline-offset: 3px;
-    }
-    footer a:hover { color: var(--ink); }
-
     @media (max-width: 560px) {
-      .masthead { flex-direction: column; gap: .6rem; }
+      .masthead { flex-direction: column; align-items: flex-start; gap: .65rem; }
       .masthead nav ul { gap: 1rem; justify-content: flex-start; }
-      .opening { padding-top: 2.25rem; }
-      .outcomes li { grid-template-columns: 1fr; gap: .15rem; }
+      .opening { padding-top: 1.8rem; }
+      .opening h1 { font-size: 1.85rem; }
+    }
+
+    @media print {
+      @page { size: letter; margin: 0.48in 0.55in 0.48in; }
+
+      html { scroll-behavior: auto; }
+      body {
+        background: #fff;
+        color: #1b1814;
+        font-size: 10.5pt;
+        line-height: 1.32;
+      }
+      a { color: #1b1814; text-decoration: none; }
+
+      .wrap { max-width: none; padding: 0; }
+      .masthead { padding: 0 0 .28rem; }
+      .masthead nav,
+      .watch,
+      .no-print,
+      .services,
+      iframe,
+      video,
+      embed,
+      object { display: none !important; }
+
+      .opening { padding: .42rem 0 .28rem; max-width: none; }
+      .opening { padding: .55rem 0 .4rem; }
+      .opening h1 {
+        font-size: 18pt;
+        margin-bottom: .28rem;
+        line-height: 1.15;
+      }
+      .opening .lede {
+        font-size: 12pt;
+        line-height: 1.35;
+        margin-bottom: .32rem;
+        max-width: none;
+      }
+      .contact { font-size: 11pt; }
+
+      .about { padding: .45rem 0 .4rem; }
+      .about h2,
+      .work h2 { font-size: 14pt; margin-bottom: .22rem; }
+      .about p { max-width: none; margin-bottom: .22rem; font-size: 11pt; line-height: 1.35; }
+      .facts { max-width: none; margin-top: .12rem; }
+      .facts li { padding: .1rem 0; font-size: 11pt; }
+
+      .work { padding: .4rem 0 0; }
+      .work .intro { margin-bottom: .35rem; font-size: 11pt; max-width: none; }
+      .cases {
+        grid-template-columns: 1fr;
+        gap: .32rem;
+      }
+      .case.wide { grid-column: auto; }
+      .cases li:nth-child(5) {
+        break-before: page;
+        page-break-before: always;
+      }
+      .case {
+        background: #fff;
+        padding: .32rem .42rem .36rem;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      .case h3 { font-size: 12pt; margin-bottom: .14rem; }
+      .case p { font-size: 10.5pt; line-height: 1.32; margin-bottom: .12rem; }
+
+      footer { padding: .4rem 0 0; border-top: 0; }
+      .screen-only { display: none !important; }
+      .print-only { display: block; font-size: 9.5pt; color: #1b1814; }
     }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header class="masthead">
-      <a class="wordmark" href="#">Broc Mayo</a>
+      <a class="wordmark" href="/">Broc Mayo</a>
       <nav>
         <ul>
-          <li><a href="#watch">YouTube</a></li>
+          <li><a href="#work">Work</a></li>
           <li><a href="#about">About</a></li>
-          <li><a href="#proof">Proof</a></li>
-          <li><a href="#hello">Hello</a></li>
-          <li><a href="/links/">Links</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
     </header>
 
     <section class="opening">
-      <h1>I build automations that cut work.</h1>
-      <p class="lede">Then I talk about AI as a money decision — cost, payback, and whether it actually ships.</p>
-      <p class="elsewhere">
-        <a href="https://www.youtube.com/@Brocmayo" target="_blank" rel="noopener noreferrer">YouTube</a>
-        <span class="sep">·</span>
-        <a href="https://x.com/brocmayo" target="_blank" rel="noopener noreferrer">X</a>
-        <span class="sep">·</span>
-        <a href="https://www.linkedin.com/in/brocmayo" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <span class="sep">·</span>
-        <a href="https://github.com/brocamayo" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <h1>I run hardware, manufacturing, and supply chain programs.</h1>
+      <p class="lede">I am looking for Program Manager and Technical Program Manager roles in hardware, manufacturing, supply chain, and new product introduction.</p>
+      <p class="contact" id="contact">
+        <a href="mailto:brocmayoapps@gmail.com">brocmayoapps@gmail.com</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="https://www.linkedin.com/in/brocmayo" target="_blank" rel="noopener noreferrer">linkedin.com/in/brocmayo</a>
       </p>
     </section>
 
-    <section class="watch" id="watch">
+    <section class="about" id="about">
+      <h2>About</h2>
+      <p class="role">Supply Chain Program Manager, Tesla (Sep 2026 - Present). I run 10+ concurrent cross-functional programs.</p>
+      <ul class="facts">
+        <li>Program Manager, Tesla (Feb 2024 - Sep 2026)</li>
+        <li>Program Manager, City of Vista (2023-2024)</li>
+        <li>Program Manager, Kaiser Permanente (2019-2023)</li>
+        <li>Operations Manager, Burger Lounge (2013-2019)</li>
+        <li>B.S. Business Management (MIS), Cal State San Marcos</li>
+        <li>PMP (renewal in progress). Lean Six Sigma Green Belt.</li>
+      </ul>
+    </section>
+
+    <section class="work" id="work">
+      <h2>Case studies</h2>
+      <p class="intro">Problem, what I did, and the result.</p>
+
+      <ul class="cases">
+        <li class="case">
+          <h3>Spend dashboards</h3>
+          <p><span class="label">Problem.</span> Department spend was hard to read by vendor, by month, by quarter, and by lead time.</p>
+          <p><span class="label">What I did.</span> Built Power BI spend dashboards for vendor, month-over-month, quarter-over-quarter, and lead times.</p>
+          <p><span class="label">Result.</span> $1M+ annual savings.</p>
+        </li>
+        <li class="case">
+          <h3>Forklift pedestrian detection</h3>
+          <p><span class="label">Problem.</span> Forklifts and pedestrians share the floor, and the detection system needed a payback case.</p>
+          <p><span class="label">What I did.</span> Built the ROI for an AI-camera forklift pedestrian detection system.</p>
+          <p><span class="label">Result.</span> $650K projected savings. 4.7-month payback.</p>
+        </li>
+        <li class="case">
+          <h3>Lithium battery fleet</h3>
+          <p><span class="label">Problem.</span> Battery cost for the fleet was not stated as total cost of ownership.</p>
+          <p><span class="label">What I did.</span> Modeled lithium-battery total cost of ownership against lead-acid for the fleet.</p>
+          <p><span class="label">Result.</span> ~$260K projected across a 60-unit fleet.</p>
+        </li>
+        <li class="case">
+          <h3>Program tracking</h3>
+          <p><span class="label">Problem.</span> Milestones and risks were not visible in one place.</p>
+          <p><span class="label">What I did.</span> Built SQL-integrated dashboards, Gantt charts, and metrics tracking. Also built Jira project health dashboards.</p>
+          <p><span class="label">Result.</span> Milestone visibility and risk identification improved 30%. Project delivery improved 20%.</p>
+        </li>
+        <li class="case">
+          <h3>Quotes and delivery status</h3>
+          <p><span class="label">Problem.</span> Quote intake and delivery status depended on someone following up by hand.</p>
+          <p><span class="label">What I did.</span> Built a Python PDF quote scraper and Power Automate delivery-status flows. Scraper code: <a href="https://github.com/brocamayo/PDF-Quote-Scraper" target="_blank" rel="noopener noreferrer">github.com/brocamayo/PDF-Quote-Scraper</a>.</p>
+          <p><span class="label">Result.</span> Manual follow-up eliminated.</p>
+        </li>
+        <li class="case">
+          <h3>City of Vista</h3>
+          <p><span class="label">Problem.</span> Day-to-day work was losing time to operational friction.</p>
+          <p><span class="label">What I did.</span> Set governance cadences at the City of Vista.</p>
+          <p><span class="label">Result.</span> Operational friction reduced 25%.</p>
+        </li>
+        <li class="case wide">
+          <h3>Snowballer</h3>
+          <p><span class="label">Problem.</span> There was no product yet. The job was a consumer iOS app for habits and money, from concept to the App Store.</p>
+          <p><span class="label">What I did.</span> Owned the product end to end. Built it in React Native and Supabase and shipped it.</p>
+          <p><span class="label">Result.</span> Live on the App Store: <a href="https://apps.apple.com/app/id6780282192" target="_blank" rel="noopener noreferrer">apps.apple.com/app/id6780282192</a>.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="tools no-print">
+      <h2>Public code</h2>
+      <ul>
+        <li><a href="https://github.com/brocamayo/PDF-Quote-Scraper" target="_blank" rel="noopener noreferrer">PDF-Quote-Scraper</a></li>
+        <li><a href="https://github.com/brocamayo/industrial-parts-image-scraper" target="_blank" rel="noopener noreferrer">industrial-parts-image-scraper</a></li>
+        <li><a href="https://github.com/brocamayo/qr-code-scanner" target="_blank" rel="noopener noreferrer">qr-code-scanner</a></li>
+        <li><a href="https://github.com/brocamayo/spare-parts-folder-gen" target="_blank" rel="noopener noreferrer">spare-parts-folder-gen</a></li>
+        <li><a href="https://github.com/brocamayo/job-application-bot" target="_blank" rel="noopener noreferrer">job-application-bot</a></li>
+        <li><a href="https://brocamayo.github.io/claude-power-user-map" target="_blank" rel="noopener noreferrer">claude-power-user-map</a></li>
+        <li><a href="https://github.com/brocamayo/youtube-learn" target="_blank" rel="noopener noreferrer">youtube-learn</a></li>
+      </ul>
+    </section>
+
+    <section class="watch no-print" id="watch">
       <div class="watch-head">
         <div>
           <p class="kicker">On YouTube</p>
-          <h2>Latest</h2>
+          <h2>Videos</h2>
         </div>
-        <a class="channel" href="https://www.youtube.com/@Brocmayo" target="_blank" rel="noopener noreferrer">@Brocmayo →</a>
+        <a class="channel" href="https://www.youtube.com/@Brocmayo" target="_blank" rel="noopener noreferrer">youtube.com/@Brocmayo</a>
       </div>
 
       <div class="watch-grid">
@@ -434,7 +509,7 @@
           <div class="embed">
             <iframe
               src="https://www.youtube-nocookie.com/embed/_vxtekKzuJA"
-              title="Grok Bot Is $60/Month Now — Broc Mayo"
+              title="Grok Bot Is $60/Month Now, Broc Mayo"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               referrerpolicy="strict-origin-when-cross-origin"
               allowfullscreen
@@ -486,93 +561,17 @@
       </div>
     </section>
 
-    <section class="about" id="about">
-      <h2>About</h2>
-      <p>I care whether a tool earns its keep. Automations that take work off the plate. AI talked about as a cost, a timeline, a payback — not a demo.</p>
-      <p>Days are at Tesla as a Program Manager. That’s proof the work holds up in a real operation. The rest of the time is YouTube, public tools, and a quiet practice helping small businesses do the same kind of work.</p>
-    </section>
-
-    <section class="about" id="work-with-me">
-      <h2>Work with me</h2>
-      <p>Independent residential property managers — after-hours maintenance and follow-up still landing on one person’s phone.</p>
-      <p>A Leak Call is about 20 minutes. If it’s a fit, a one-week map is $1,500.</p>
-      <p><a href="https://www.linkedin.com/in/brocmayo" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
-    </section>
-
-    <section class="proof" id="proof">
-      <h2>Proof</h2>
-      <p class="intro">Not the name of this site — just where some of the work had to survive contact with a factory floor, plus the tools that are public.</p>
-
-      <ul class="outcomes">
-        <li>
-          <span class="fig">$1M+</span>
-          <p>Annual savings from spend dashboards</p>
-        </li>
-        <li>
-          <span class="fig">$650K</span>
-          <p>Projected savings — forklift pedestrian detection</p>
-        </li>
-        <li>
-          <span class="fig">$260K</span>
-          <p>Projected savings — lithium battery fleet</p>
-        </li>
-        <li>
-          <span class="fig">+20%</span>
-          <p>Project delivery via Jira dashboards</p>
-        </li>
-      </ul>
-
-      <div class="shipped">
-        <h3>What shipped</h3>
-        <ul>
-          <li>Department spend dashboard (Power BI) — vendor, MoM/QoQ, lead times</li>
-          <li>PCM project health dashboards in Jira</li>
-          <li>Forklift pedestrian-detection ROI case — 4.7-month payback</li>
-          <li>Lithium vs. lead-acid TCO for a 60-unit fleet</li>
-          <li>PDF quote extraction into Excel — <a href="https://github.com/brocamayo/PDF-Quote-Scraper" target="_blank" rel="noopener noreferrer">code</a></li>
-          <li>Teams → SharePoint delivery-status automation (Power Automate)</li>
-        </ul>
+    <section class="app-note no-print" id="socialq">
+      <img src="/icons/socialq-icon-512.png" alt="Broc Mayo app icon" width="48" height="48" />
+      <div>
+        <h2>Broc Mayo app</h2>
+        <p>A video publishing app. It schedules and posts videos to the YouTube, Instagram, Facebook, TikTok, and X accounts you log in to. <a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms of Service</a></p>
       </div>
-
-      <div class="tools">
-        <h3>Public tools</h3>
-        <ul>
-          <li><a href="https://github.com/brocamayo/PDF-Quote-Scraper" target="_blank" rel="noopener noreferrer">PDF-Quote-Scraper</a></li>
-          <li><a href="https://github.com/brocamayo/po-justification-assistant" target="_blank" rel="noopener noreferrer">po-justification-assistant</a></li>
-          <li><a href="https://github.com/brocamayo/industrial-parts-image-scraper" target="_blank" rel="noopener noreferrer">industrial-parts-image-scraper</a></li>
-          <li><a href="https://github.com/brocamayo/qr-code-scanner" target="_blank" rel="noopener noreferrer">qr-code-scanner</a></li>
-          <li><a href="https://github.com/brocamayo/spare-parts-folder-gen" target="_blank" rel="noopener noreferrer">spare-parts-folder-gen</a></li>
-          <li><a href="https://github.com/brocamayo/job-application-bot" target="_blank" rel="noopener noreferrer">job-application-bot</a></li>
-          <li><a href="https://brocamayo.github.io/claude-power-user-map" target="_blank" rel="noopener noreferrer">claude-power-user-map</a></li>
-          <li><a href="https://github.com/brocamayo/youtube-learn" target="_blank" rel="noopener noreferrer">youtube-learn</a></li>
-        </ul>
-      </div>
-
-      <div class="app" id="socialq">
-        <img src="/icons/socialq-icon-512.png" alt="Broc Mayo app icon" width="56" height="56" />
-        <div>
-          <h3>Broc Mayo app</h3>
-          <p>A video publishing app: it schedules and posts videos to the YouTube, Instagram, Facebook, TikTok and X accounts you log in to. <a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms of Service</a></p>
-        </div>
-      </div>
-    </section>
-
-    <section class="close" id="hello">
-      <h2>Hello</h2>
-      <p>Open to interesting problems, people following along, and working together when it’s a fit.</p>
-      <p class="elsewhere">
-        <a href="https://www.youtube.com/@Brocmayo" target="_blank" rel="noopener noreferrer">YouTube</a>
-        <span class="sep">·</span>
-        <a href="https://x.com/brocmayo" target="_blank" rel="noopener noreferrer">X</a>
-        <span class="sep">·</span>
-        <a href="https://www.linkedin.com/in/brocmayo" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <span class="sep">·</span>
-        <a href="https://github.com/brocamayo" target="_blank" rel="noopener noreferrer">GitHub</a>
-      </p>
     </section>
 
     <footer>
-      <p>© 2026 Broc Mayo · <a href="/links/">Links</a></p>
+      <p class="screen-only">© 2026 Broc Mayo · <a href="/links/">Links</a> · <a class="services" href="/services/">Services</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></p>
+      <p class="print-only">brocmayoapps@gmail.com · linkedin.com/in/brocmayo · brocamayo.github.io</p>
     </footer>
   </div>
 </body>
